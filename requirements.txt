@@ -1,1 +1,1 @@
-socket
+# No external dependencies
